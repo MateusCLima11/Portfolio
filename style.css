@@ -195,6 +195,7 @@ body {
 
 .flip-card {
     background-color: transparent;
+    width: 250px; /* <--- Única linha adicionada aqui */
     height: 250px;
     perspective: 1000px;
     cursor: pointer;
