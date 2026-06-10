@@ -137,3 +137,63 @@
                     </div>
                 </div>
             </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="assets/git-logo.svg" alt="Git">
+                        <h3>Git</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>Git</h3>
+                        <p>É um sistema de controle de versão distribuído, essencial para o desenvolvimento de software. Ele permite rastrear alterações no código ao longo do tempo, reverter para versões anteriores e facilitar a colaboração entre equipes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <img src="assets/react-logo.svg" alt="React.js">
+                        <h3>React.js</h3>
+                    </div>
+                    <div class="flip-card-back">
+                        <h3>React.js</h3>
+                        <p>Uma biblioteca para construir interfaces de usuário (UI) interativas e dinâmicas. Focada em componentes reutilizáveis, o que facilita a criação e manutenção de aplicações complexas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <h2>Contato</h2>
+        <div class="contatos">
+            <a href="https://www.linkedin.com/in/mateus-da-conceição-lima-66976a301?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+                LinkedIn
+            </a>
+            <a href="https://github.com/MateusCLima11" target="_blank">
+                GitHub
+            </a>
+            <a href="mailto:mateuslimasesi@gmail.com">
+                E-mail
+            </a>
+        </div>
+
+        <p style="margin-top: 40px; color: #d1d5db; font-size: 0.9rem;">
+            &copy; 2026 Mateus C. Lima. Todos os direitos reservados.
+        </p>
+    </footer>
+
+    <script>
+        const cards = document.querySelectorAll('.flip-card');
+
+        cards.forEach(card => {
+            card.addEventListener('click', function() {
+                this.classList.toggle('is-flipped');
+            });
+        });
+    </script>
+
+</body>
+</html>
