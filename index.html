@@ -3,18 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Portfólio - Mateus</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header class="navbar">
-
         <h1 class="logo">Mateus C. Lima</h1>
-
         <nav>
             <a href="#sobre">Sobre</a>
             <a href="#formacao">Formação</a>
@@ -22,91 +18,61 @@
             <a href="#contato">Contato</a>
             <a href="#conhecimentos">Conhecimentos</a>
         </nav>
-
     </header>
 
-
     <section class="hero">
-
         <div class="hero-text">
-
             <h2>Desenvolvedor em formação</h2>
-
             <p>
                 Estudante de tecnologia focado em desenvolvimento web,
                 interfaces modernas e aprendizado contínuo.
             </p>
-
             <a href="#projetos" class="btn">
                 Minha Jornada
             </a>
-
         </div>
-
     </section>
 
-
     <section class="allcards">
-
         <div class="card" id="sobre">
-
             <img src="assets/sobremim.jpg" alt="Código HTML">
-
             <h2>Sobre Mim</h2>
-
             <p>
                 Olá! Me chamo Mateus Conceição, tenho 20 anos e sou natural da Bahia. 
                 Sou um entusiasta da tecnologia que busca transformar lógica em interfaces modernas e funcionais, focando sempre em aprendizado contínuo e inovação.
             </p>
-
         </div>
 
-
         <div class="card" id="formacao">
-
             <img src="assets/formacao.jpg" alt="Tecnologias">
-
             <h2>Formação & Habilidades</h2>
-
             <p>
-                    Realizei meu ensino médio na Rede SESI e, atualmente, curso Desenvolvimento de Sistemas no SENAI e Licenciatura em Computação na UFRB. Estudo tecnologias como HTML, CSS, JavaScript, React, Node.js, Python e Git.
-</p>
-
+                Realizei meu ensino médio na Rede SESI e, atualmente, curso Desenvolvimento de Sistemas no SENAI e Licenciatura em Computação na UFRB. Estudo tecnologias como HTML, CSS, JavaScript, React, Node.js, Python e Git.
+            </p>
             <div class="logos">
-
                 <img src="assets/sesi.png" alt="SESI">
                 <img src="assets/senai.png" alt="SENAI">
                 <img src="assets/ufrb.png" alt="UFRB">
-
             </div>
-
         </div>
 
-
         <div class="card" id="projetos">
-
             <img src="assets/projetos.jpg" alt="Projetos">
-
             <h2>Projetos</h2>
-
             <p>
                 Acompanhe minha evolução através de projetos acadêmicos e práticos. 
                 Aqui você encontra desde interfaces fundamentais até aplicações integradas, refletindo minha jornada de estudos e desafios superados.
             </p>
-
             <a href="https://github.com/MateusCLima11" target="_blank" class="btn-card">
                 GitHub
             </a>
-
         </div>
-
     </section>
 
     <section id="conhecimentos" class="conhecimentos-section">
         <h2 class="titulo-conhecimentos">Conhecimentos</h2>
-
+        
         <div class="flip-cards-container">
-
             <div class="flip-card">
                 <div class="flip-card-inner">
                     <div class="flip-card-front">
@@ -171,71 +137,3 @@
                     </div>
                 </div>
             </div>
-
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <img src="assets/git-logo.svg" alt="Git">
-                        <h3>Git</h3>
-                    </div>
-                    <div class="flip-card-back">
-                        <h3>Git</h3>
-                        <p>É um sistema de controle de versão distribuído, essencial para o desenvolvimento de software. Ele permite rastrear alterações no código ao longo do tempo, reverter para versões anteriores e facilitar a colaboração entre equipes.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <img src="assets/react-logo.svg" alt="React.js">
-                        <h3>React.js</h3>
-                    </div>
-                    <div class="flip-card-back">
-                        <h3>React.js</h3>
-                        <p>Uma biblioteca para construir interfaces de usuário (UI) interativas e dinâmicas. Focada em componentes reutilizáveis, o que facilita a criação e manutenção de aplicações complexas.</p>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <footer id="contato">
-
-        <h2>Contato</h2>
-
-        <div class="contatos">
-
-            <a href="https://www.linkedin.com/in/mateus-da-conceição-lima-66976a301?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-                LinkedIn
-            </a>
-
-            <a href="https://github.com/MateusCLima11" target="_blank">
-                GitHub
-            </a>
-
-            <a href="mailto:mateuslimasesi@gmail.com">
-                E-mail
-            </a>
-
-        </div>
-
-        <p style="margin-top: 40px; color: #d1d5db; font-size: 0.9rem;">
-            &copy; 2026 Mateus C. Lima. Todos os direitos reservados.
-        </p>
-
-    </footer>
-
-    <script>
-        const cards = document.querySelectorAll('.flip-card');
-
-        cards.forEach(card => {
-            card.addEventListener('click', function() {
-                this.classList.toggle('is-flipped');
-            });
-        });
-    </script>
-
-</body>
-</html>
