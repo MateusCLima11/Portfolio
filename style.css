@@ -171,6 +171,174 @@ body {
     color: #0f172a;
 }
 
+/* ===== Certificados ===== */
+.certificados-section {
+    padding: 60px 20px;
+    background-color: #1e293b;
+    text-align: center;
+    border-top: 1px solid #334155;
+    border-bottom: 1px solid #334155;
+}
+
+.titulo-certificados {
+    color: #38bdf8;
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.desc-certificados {
+    color: #cbd5e1;
+    font-size: 1rem;
+    margin-bottom: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.certificados-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.certificado-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer; 
+}
+
+.certificado-card:hover {
+    transform: translateY(-8px); 
+    box-shadow: 0 8px 30px rgba(56, 189, 248, 0.3);
+}
+
+.certificado-img {
+    width: 160px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* ===== Modal (Pop-up) Modernizado ===== */
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 2000; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(15, 23, 42, 0.95); /* Fundo um pouco mais escuro para focar no certificado */
+    backdrop-filter: blur(8px); /* Desfoque um pouco mais forte no fundo */
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.modal.show {
+    display: flex;
+    opacity: 1;
+}
+
+.modal-content {
+    position: relative;
+    /* Fundo transparente para tirar o aspecto de "caixa" */
+    background-color: transparent;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+    text-align: center;
+    max-width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    /* Animação mais fluida e com um leve "quique" */
+    transform: scale(0.9);
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
+}
+
+.modal.show .modal-content {
+    transform: scale(1);
+}
+
+/* Link ao redor da imagem */
+.modal-content a {
+    text-decoration: none;
+    display: block;
+    position: relative;
+}
+
+/* Imagem do Certificado Flutuante */
+.certificado-pdf-img {
+    max-width: 100%;
+    max-height: 70vh;
+    border-radius: 16px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Borda clarinha muito sutil */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efeito de brilho azul ao passar o mouse no certificado */
+.certificado-pdf-img:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 20px 50px rgba(56, 189, 248, 0.25);
+}
+
+/* Botão Fechar Minimalista e Dinâmico */
+.close-btn {
+    position: absolute;
+    top: -45px;
+    right: -10px;
+    background-color: rgba(255, 255, 255, 0.1); /* Fundo translúcido */
+    color: #cbd5e1;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: 300;
+    cursor: pointer;
+    backdrop-filter: blur(4px);
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+/* Ao passar o mouse, ele gira e fica vermelho */
+.close-btn:hover {
+    background-color: #ef4444;
+    color: #ffffff;
+    transform: rotate(90deg);
+}
+
+/* Texto transformado em uma tag (Pill/Badge) moderna */
+.clique-aviso {
+    margin-top: 25px;
+    background-color: rgba(56, 189, 248, 0.1);
+    color: #38bdf8;
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    transition: all 0.3s ease;
+    pointer-events: none; /* Impede que o texto bloqueie cliques indesejados */
+}
+
 /* ===== Conhecimentos / Flip Cards ===== */
 .conhecimentos-section {
     padding: 80px 60px;
@@ -195,7 +363,7 @@ body {
 
 .flip-card {
     background-color: transparent;
-    width: 250px; /* <--- Única linha adicionada aqui */
+    width: 250px;
     height: 250px;
     perspective: 1000px;
     cursor: pointer;
@@ -313,7 +481,8 @@ footer h2 {
     }
 
     .allcards,
-    .conhecimentos-section {
+    .conhecimentos-section,
+    .certificados-section {
         padding: 40px 20px;
     }
 }
