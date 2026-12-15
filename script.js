@@ -1,28 +1,80 @@
-// Lógica dos Flip Cards (Conhecimentos)
-const cards = document.querySelectorAll('.flip-card');
 
-cards.forEach(card => {
-    card.addEventListener('click', function() {
-        this.classList.toggle('is-flipped');
+// =========================================
+// MENU MOBILE
+// =========================================
+
+const menuToggle = document.querySelector("#menu-toggle");
+const navLinks = document.querySelector("#nav-links");
+
+menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("active");
+
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Fechar menu" : "Abrir menu"
+    );
+});
+
+// Fecha o menu ao selecionar uma seção
+
+navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Abrir menu");
     });
 });
 
-// Lógica do Modal de Certificados
-const modal = document.getElementById('modal-certificado');
+// =========================================
+// MODAL DA CERTIFICAÇÃO
+// =========================================
 
-function abrirModal() {
-    modal.classList.add('show');
-    document.body.style.overflow = 'hidden'; // Impede o fundo de rolar
-}
+const certificationModal = document.querySelector(
+    "#certification-modal"
+);
 
-function fecharModal() {
-    modal.classList.remove('show');
-    document.body.style.overflow = 'auto'; // Volta a permitir rolagem
-}
+const openCertification = document.querySelector(
+    "#open-certification"
+);
 
-// Fechar o modal se o usuário clicar fora da caixa do certificado
-window.onclick = function(event) {
-    if (event.target === modal) {
-        fecharModal();
+const closeCertification = document.querySelector(
+    "#close-certification"
+);
+
+const modalOk = document.querySelector("#modal-ok");
+
+// Abre o modal
+
+openCertification.addEventListener("click", () => {
+    certificationModal.showModal();
+});
+
+// Fecha pelo botão X
+
+closeCertification.addEventListener("click", () => {
+    certificationModal.close();
+});
+
+// Fecha pelo botão Entendi
+
+modalOk.addEventListener("click", () => {
+    certificationModal.close();
+});
+
+// Fecha ao clicar fora do conteúdo
+
+certificationModal.addEventListener("click", (event) => {
+    if (event.target === certificationModal) {
+        certificationModal.close();
     }
-}
+});
+
+// =========================================
+// ANO AUTOMÁTICO DO RODAPÉ
+// =========================================
+
+const currentYear = document.querySelector("#current-year");
+
+currentYear.textContent = new Date().getFullYear();

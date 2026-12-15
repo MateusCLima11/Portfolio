@@ -1,218 +1,603 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio - Mateus</title>
+
+    <meta name="description" content="Portfólio acadêmico e profissional de um estudante de Licenciatura em Computação e Desenvolvimento de Sistemas.">
+    <meta name="author" content="Mateus da Conceição Lima">
+
+    <title>Portfólio | Mateus Lima</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <header class="navbar">
-        <h1 class="logo">Mateus C. Lima</h1>
-        <nav>
-            <a href="#sobre">Sobre</a>
-            <a href="#formacao">Formação</a>
-            <a href="#projetos">Projetos</a>
-            <a href="#certificados">Certificados</a>
-            <a href="#conhecimentos">Conhecimentos</a>
-            <a href="#contato">Contato</a>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Navegação principal">
+            <a href="#inicio" class="logo">
+                <span class="logo-mark">M.</span>
+                <span>Mateus Lima</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="nav-links"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#competencias">Competências</a></li>
+                <li><a href="#contato" class="nav-contact">Contato <span>↗</span></a></li>
+            </ul>
         </nav>
     </header>
 
-    <section class="hero">
-        <div class="hero-text">
-            <h2>Desenvolvedor em Formação</h2>
-            <p>
-                Estudante de tecnologia focado em desenvolvimento web,
-                interfaces modernas e aprendizado contínuo.
-            </p>
-            <a href="#projetos" class="btn">
-                Minha Jornada
+    <main>
+
+        <!-- HERO -->
+        <section class="hero container" id="inicio">
+            <div class="hero-content">
+                <span class="eyebrow">
+                    <span class="status-dot"></span>
+                    PORTFÓLIO ACADÊMICO E PROFISSIONAL
+                </span>
+
+                <h1>
+                    Tecnologia,<br>
+                    educação e <span class="highlight">construção.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Estudante de Licenciatura em Computação e Técnico em
+                    Desenvolvimento de Sistemas. Interesso-me pelo
+                    desenvolvimento de software, pensamento computacional
+                    e pelas possibilidades da tecnologia na educação.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#projetos" class="button button-primary">
+                        Conheça meus projetos <span>↗</span>
+                    </a>
+
+                    <a href="#sobre" class="text-link">
+                        Mais sobre mim <span>↓</span>
+                    </a>
+                </div>
+            </div>
+
+            <aside class="hero-aside">
+                <div class="hero-aside-line"></div>
+
+                <span class="mono-label">ÁREAS DE INTERESSE</span>
+
+                <ul class="interest-list">
+                    <li>Desenvolvimento de software</li>
+                    <li>Educação e tecnologia</li>
+                    <li>Pensamento computacional</li>
+                    <li>Inteligência artificial</li>
+                </ul>
+
+                <div class="hero-index">
+                    <span>BA</span>
+                    <span>BRASIL · 2026</span>
+                </div>
+            </aside>
+
+            <div class="hero-bottom">
+                <span>EXPLORANDO IDEIAS, DESENVOLVENDO SOLUÇÕES.</span>
+                <a href="#sobre" aria-label="Ir para a seção Sobre">↓</a>
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+        <section class="section section-about" id="sobre">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-index">01 / SOBRE</span>
+                    <h2>Aprender, experimentar<br>e transformar conhecimento.</h2>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-intro">
+                        <p class="lead">
+                            A tecnologia me interessa não apenas pelo que
+                            permite construir, mas também pelas possibilidades
+                            que abre para compartilhar, aprender e resolver problemas.
+                        </p>
+                    </div>
+
+                    <div class="about-details">
+                        <p>
+                            Minha formação reúne duas perspectivas
+                            complementares: o desenvolvimento de sistemas
+                            e a formação docente. Essa combinação orienta
+                            meu interesse por soluções digitais que sejam
+                            funcionais, acessíveis e relevantes.
+                        </p>
+
+                        <p>
+                            Tenho explorado projetos próprios, ferramentas
+                            de desenvolvimento e práticas pedagógicas
+                            relacionadas ao pensamento computacional e
+                            ao uso crítico da inteligência artificial.
+                        </p>
+
+                        <div class="about-note">
+                            <span class="note-symbol">✳</span>
+                            <span>Entre os códigos e as salas de aula.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORMAÇÃO -->
+        <section class="section section-education" id="formacao">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-index">02 / FORMAÇÃO</span>
+                    <h2>Uma formação em construção.</h2>
+                    <p>Minha trajetória acadêmica e técnica.</p>
+                </div>
+
+                <div class="education-list">
+
+                    <article class="education-item">
+                        <div class="education-date">
+                            EM ANDAMENTO
+
+                            <div class="education-brand education-brand--ufrb">
+                                <img
+                                    src="assets/logo-ufrb.png"
+                                    alt="Logo da Universidade Federal do Recôncavo da Bahia"
+                                    loading="lazy"
+                                >
+                            </div>
+                        </div>
+
+                        <div class="education-content">
+                            <span class="education-type">ENSINO SUPERIOR</span>
+                            <h3>Licenciatura em Computação</h3>
+                            <p>Universidade Federal do Recôncavo da Bahia — UFRB</p>
+                            <span class="education-detail">CETEC · Cruz das Almas, BA</span>
+                        </div>
+
+                        <span class="education-number">01</span>
+                    </article>
+
+                    <article class="education-item">
+                        <div class="education-date">
+                            EM ANDAMENTO
+
+                            <div class="education-brand education-brand--senai">
+                                <img
+                                    src="assets/logo-senai.png"
+                                    alt="Logo do SENAI"
+                                    loading="lazy"
+                                >
+                            </div>
+                        </div>
+
+                        <div class="education-content">
+                            <span class="education-type">ENSINO TÉCNICO</span>
+                            <h3>Técnico em Desenvolvimento de Sistemas</h3>
+                            <p>Serviço Nacional de Aprendizagem Industrial — SENAI</p>
+                            <span class="education-detail">Bahia</span>
+                        </div>
+
+                        <span class="education-number">02</span>
+                    </article>
+
+                                        <article class="education-item">
+                        <div class="education-date">
+                            FORMAÇÃO
+
+                            <div class="education-brand education-brand--sesi">
+                                <img
+                                    src="assets/logo-sesi.png"
+                                    alt="Logo do SESI"
+                                    loading="lazy"
+                                >
+                            </div>
+                        </div>
+
+                        <div class="education-content">
+                            <span class="education-type">ENSINO MÉDIO</span>
+                            <h3>Ensino Fundamental e Médio</h3>
+                            <p>Serviço Social da Indústria — SESI</p>
+                            <span class="education-detail">Bahia</span>
+                        </div>
+
+                        <span class="education-number">03</span>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJETOS -->
+        <section class="section section-projects" id="projetos">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-index">03 / PROJETOS</span>
+                    <h2>Ideias que saíram do papel.</h2>
+                    <p>Experimentos, aplicações e iniciativas em desenvolvimento.</p>
+                </div>
+
+                <div class="projects-list">
+
+                    <!-- STUDYFLOW -->
+                    <article class="project-card project-featured">
+                        <div class="project-meta">
+                            <span class="project-number">01</span>
+                            <span class="project-category">DESENVOLVIMENTO WEB</span>
+                            <span class="project-status">FUNCIONAL</span>
+                        </div>
+
+                        <div class="project-info">
+                            <h3>StudyFlow</h3>
+
+                            <p>
+                                Aplicação web para organização e gerenciamento
+                                de estudos. Permite cadastrar, editar, excluir
+                                e pesquisar disciplinas, além de acompanhar
+                                indicadores atualizados automaticamente.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>JavaScript</span>
+                                <span>Vite</span>
+                                <span>CSS</span>
+                                <span>LocalStorage</span>
+                            </div>
+
+                            <div class="project-actions">
+                                <a
+                                    href="https://study-flow-gamma-one.vercel.app/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="project-link"
+                                >
+                                    Acessar aplicação <span>↗</span>
+                                </a>
+
+                                <a
+                                    href="https://github.com/MateusCLima11/StudyFlow"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="project-link"
+                                >
+                                    Ver código-fonte no GitHub <span>↗</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="project-aside">
+                            <span class="project-aside-label">01 — APLICAÇÃO</span>
+                            <span class="project-aside-symbol">S.</span>
+                            <span class="project-aside-caption">Organização de estudos</span>
+                        </div>
+                    </article>
+
+                    <!-- KIT DIGITAL -->
+                    <article class="project-card">
+                        <div class="project-meta">
+                            <span class="project-number">02</span>
+                            <span class="project-category">EDUCAÇÃO E TECNOLOGIA</span>
+                        </div>
+
+                        <div class="project-info">
+                            <h3>Kit Digital de Estudo Crítico</h3>
+
+                            <p>
+                                Iniciativa de extensão universitária voltada
+                                ao letramento digital e ao uso crítico da
+                                inteligência artificial na aprendizagem.
+                                A proposta reúne materiais didáticos e
+                                orientações para o uso consciente dessas ferramentas.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>UFRB</span>
+                                <span>IA na Educação</span>
+                                <span>Letramento Digital</span>
+                                <span>Formação</span>
+                            </div>
+
+                            <span class="project-note">PROJETO DE EXTENSÃO UNIVERSITÁRIA</span>
+                        </div>
+
+                        <div class="project-aside project-aside-education">
+                            <span class="project-aside-label">02 — EDUCAÇÃO</span>
+                            <span class="project-aside-symbol">K.</span>
+                            <span class="project-aside-caption">Aprendizagem crítica</span>
+                        </div>
+                    </article>
+
+                    <!-- YT DOWNLOADER -->
+                    <article class="project-card">
+                        <div class="project-meta">
+                            <span class="project-number">03</span>
+                            <span class="project-category">DESENVOLVIMENTO DE SOFTWARE</span>
+                        </div>
+
+                        <div class="project-info">
+                            <h3>YT Downloader</h3>
+
+                            <p>
+                                Aplicação desenvolvida em Python para
+                                gerenciamento de downloads de mídia,
+                                com interface gráfica, seleção de formato
+                                e qualidade, histórico e acompanhamento
+                                do progresso das operações.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>CustomTkinter</span>
+                                <span>Flask</span>
+                                <span>yt-dlp</span>
+                            </div>
+
+                            <span class="project-note">APLICAÇÃO DESKTOP E EXPERIMENTO WEB</span>
+                        </div>
+
+                        <div class="project-aside">
+                            <span class="project-aside-label">03 — SOFTWARE</span>
+                            <span class="project-aside-symbol">Y.</span>
+                            <span class="project-aside-caption">Automação e interfaces</span>
+                        </div>
+                    </article>
+
+                    <!-- CINEAPP -->
+                    <article class="project-card">
+                        <div class="project-meta">
+                            <span class="project-number">04</span>
+                            <span class="project-category">DESENVOLVIMENTO WEB</span>
+                        </div>
+
+                        <div class="project-info">
+                            <h3>CineApp</h3>
+
+                            <p>
+                                Projeto de aplicação web desenvolvido
+                                para explorar a construção de interfaces
+                                e a integração entre HTML, CSS e JavaScript,
+                                trabalhando a organização e a interação
+                                de componentes no navegador.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <span class="project-note">PROJETO DE APRENDIZAGEM</span>
+                        </div>
+
+                        <div class="project-aside">
+                            <span class="project-aside-label">04 — INTERFACES</span>
+                            <span class="project-aside-symbol">C.</span>
+                            <span class="project-aside-caption">Experiência web</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICAÇÕES -->
+        <section class="section section-certifications" id="certificacoes">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-index">04 / CERTIFICAÇÕES</span>
+                    <h2>Conhecimento também se constrói fora da sala.</h2>
+                </div>
+
+                <article class="certification-card">
+                    <div class="certification-mark">AWS</div>
+
+                    <div class="certification-info">
+                        <span class="education-type">AWS ACADEMY</span>
+                        <h3>Cloud Architecting</h3>
+                        <p>
+                            Formação introdutória em arquitetura de soluções
+                            na nuvem, com conceitos e serviços da Amazon Web Services.
+                        </p>
+                        <button class="text-link certification-button" id="open-certification" type="button">
+                            Ver detalhes <span>↗</span>
+                        </button>
+                    </div>
+
+                    <span class="certification-year">AWS</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- COMPETÊNCIAS -->
+        <section class="section section-skills" id="competencias">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="section-index">05 / COMPETÊNCIAS</span>
+                    <h2>Ferramentas e conhecimentos.</h2>
+                    <p>Áreas exploradas durante minha formação e meus projetos.</p>
+                </div>
+
+                <div class="skills-grid">
+
+                    <article class="skill-group">
+                        <span class="skill-index">01</span>
+                        <h3>Desenvolvimento web</h3>
+                        <p>Construção de interfaces e aplicações para a web.</p>
+                        <div class="skill-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>React</span>
+                            <span>Vite</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-group">
+                        <span class="skill-index">02</span>
+                        <h3>Programação</h3>
+                        <p>Lógica, estruturação de aplicações e resolução de problemas.</p>
+                        <div class="skill-tags">
+                            <span>Python</span>
+                            <span>JavaScript</span>
+                            <span>Programação estruturada</span>
+                            <span>Programação orientada a objetos</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-group">
+                        <span class="skill-index">03</span>
+                        <h3>Dados e ferramentas</h3>
+                        <p>Organização de dados e ferramentas de desenvolvimento.</p>
+                        <div class="skill-tags">
+                            <span>MySQL</span>
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>VS Code</span>
+                            <span>LocalStorage</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-group">
+                        <span class="skill-index">04</span>
+                        <h3>Educação e tecnologia</h3>
+                        <p>Articulação entre tecnologia, aprendizagem e prática pedagógica.</p>
+                        <div class="skill-tags">
+                            <span>Pensamento computacional</span>
+                            <span>Scratch</span>
+                            <span>IA generativa</span>
+                            <span>Letramento digital</span>
+                            <span>Tecnologias educacionais</span>
+                            <span>Desenvolvimento de software</span>
+                        </div>
+                    </article>
+
+                </div>
+
+                <p class="skills-disclaimer">
+                    Competências em desenvolvimento contínuo, acompanhando
+                    a formação acadêmica e a prática em projetos.
+                </p>
+            </div>
+        </section>
+
+        <!-- CONTATOS -->
+        <section class="section section-contact" id="contato">
+            <div class="container">
+                <span class="section-index">06 / CONTATO</span>
+
+                <div class="contact-content">
+                    <h2>
+                        Vamos construir<br>
+                        algo <span class="highlight">interessante?</span>
+                    </h2>
+
+                    <p>
+                        Estou aberto a conexões, oportunidades de aprendizagem
+                        e projetos que aproximem tecnologia e educação.
+                    </p>
+
+                    <div class="contact-links">
+                        <a
+                            href="https://github.com/MateusCLima11"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            GitHub <span>↗</span>
+                        </a>
+
+                        <!-- Perfil do LinkedIn -->
+                        <a
+                            href="https://www.linkedin.com/in/mateus-da-conceição-lima-66976a301/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            LinkedIn <span>↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-decoration">M.</div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a href="#inicio" class="logo">
+                <span class="logo-mark">M.</span>
+                <span>Mateus Lima</span>
             </a>
+
+            <p>Desenvolvido com curiosidade e vontade de aprender.</p>
+
+            <span class="footer-year">© <span id="current-year">2026</span></span>
         </div>
-    </section>
-
-    <section class="allcards">
-        <div class="card" id="sobre">
-            <img src="assets/sobremim.jpg" alt="Sobre mim">
-            <h2>Sobre Mim</h2>
-            <p>
-                Olá! Me chamo Mateus Conceição, tenho 20 anos e sou natural da Bahia. 
-                Sou um entusiasta da tecnologia que busca transformar lógica em interfaces modernas e funcionais, focando sempre em aprendizado contínuo e inovação.
-            </p>
-        </div>
-
-        <div class="card" id="formacao">
-            <img src="assets/formacao.jpg" alt="Tecnologias">
-            <h2>Formação & Habilidades</h2>
-            <p>
-                Realizei meu ensino médio na Rede SESI e, atualmente, curso Desenvolvimento de Sistemas no SENAI e Licenciatura em Computação na UFRB. Estudo tecnologias como HTML, CSS, JavaScript, React, Node.js, Python e Git.
-            </p>
-            <div class="logos">
-                <img src="assets/sesi.png" alt="SESI">
-                <img src="assets/senai.png" alt="SENAI">
-                <img src="assets/ufrb.png" alt="UFRB">
-            </div>
-        </div>
-
-        <div class="card" id="projetos">
-            <img src="assets/projetos.jpg" alt="Projetos">
-            <h2>Projetos</h2>
-            <p>
-                Acompanhe minha evolução através de projetos acadêmicos e práticos. 
-                Aqui você encontra desde interfaces fundamentais até aplicações integradas, refletindo minha jornada de estudos e desafios superados.
-            </p>
-            <a href="https://github.com/MateusCLima11" target="_blank" class="btn-card">
-                GitHub
-            </a>
-        </div>
-    </section>
-
-    <section id="certificados" class="certificados-section">
-        <h2 class="titulo-certificados">Certificações</h2>
-        <p class="desc-certificados">Reconhecimentos oficiais e certificações validas.</p>
-        
-        <div class="certificados-container">
-            
-            <div class="certificado-card" onclick="abrirModal()">
-                <img src="assets/aws-academy-graduate-cloud-architecting-training-ba.png" alt="Medalha AWS Academy" class="certificado-img">
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== Modal (Pop-up) do Certificado ===== -->
-    <div id="modal-certificado" class="modal">
-        <div class="modal-content">
-            <span class="close-btn" onclick="fecharModal()">&times;</span>
-            
-            <a href="https://www.credly.com/badges/60935c5f-ab55-4b33-b9f0-d05b16f9b665/public_url" target="_blank">
-                <img src="assets/AWS_Academy_Graduate___Cloud_Architecting___Training_Badge_Badge20260730-8-bunoin.png" alt="Certificado Completo" class="certificado-pdf-img">
-            </a>
-            
-            <p class="clique-aviso">Clique na imagem para validar no site oficial</p>
-        </div>
-    </div>
-
-    <!-- ===== Conhecimentos ===== -->
-    <section id="conhecimentos" class="conhecimentos-section">
-        <h2 class="titulo-conhecimentos">Conhecimentos</h2>
-        
-        <div class="flip-cards-container">
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <img src="assets/html5-logo.svg" alt="HTML5">
-                        <h3>HTML5</h3>
-                    </div>
-                    <div class="flip-card-back">
-                        <h3>HTML5</h3>
-                        <p>É a linguagem padrão usada para criar e estruturar páginas na web. Ele utiliza uma série de elementos ou "tags" para definir diferentes partes de um documento, como cabeçalhos, parágrafos, links, imagens, e outros tipos de conteúdo.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <img src="assets/css3-logo.svg" alt="CSS3">
-                        <h3>CSS3</h3>
-                    </div>
-                    <div class="flip-card-back">
-                        <h3>CSS3</h3>
-                        <p>É uma linguagem usada para estilizar e formatar o layout de documentos HTML. Ele controla a aparência visual de elementos, como cores, fontes, espaçamento, e posicionamento na página.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <img src="assets/javascript-logo.svg" alt="JavaScript">
-                        <h3>JavaScript</h3>
-                    </div>
-                    <div class="flip-card-back">
-                        <h3>JavaScript</h3>
-                        <p>É uma linguagem de programação usada para adicionar interatividade e dinamismo a páginas web. Ele permite manipular elementos HTML, responder a eventos de usuário, e criar aplicações web complexas.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <img src="assets/python-logo.svg" alt="Python">
-                        <h3>Python</h3>
-                    </div>
-                    <div class="flip-card-back">
-                        <h3>Python</h3>
-                        <p>É uma linguagem de programação de alto nível, conhecida por sua sintaxe simples e legibilidade. Ela é amplamente usada em diversos domínios como desenvolvimento web, análise de dados e inteligência artificial.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <img src="assets/nodejs-logo.svg" alt="Node.js">
-                        <h3>Node.js</h3>
-                    </div>
-                    <div class="flip-card-back">
-                        <h3>Node.js</h3>
-                        <p>É um ambiente de execução JavaScript construído no motor V8 do Chrome. Ele permite executar código JavaScript fora do navegador, sendo amplamente utilizado para construir aplicações back-end rápidas e escaláveis.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <img src="assets/git-logo.svg" alt="Git">
-                        <h3>Git</h3>
-                    </div>
-                    <div class="flip-card-back">
-                        <h3>Git</h3>
-                        <p>É um sistema de controle de versão distribuído, essencial para o desenvolvimento de software. Ele permite rastrear alterações no código ao longo do tempo, reverter para versões anteriores e facilitar a colaboração entre equipes.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="flip-card">
-                <div class="flip-card-inner">
-                    <div class="flip-card-front">
-                        <img src="assets/react-logo.svg" alt="React.js">
-                        <h3>React.js</h3>
-                    </div>
-                    <div class="flip-card-back">
-                        <h3>React.js</h3>
-                        <p>Uma biblioteca para construir interfaces de usuário (UI) interativas e dinâmicas. Focada em componentes reutilizáveis, o que facilita a criação e manutenção de aplicações complexas.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== Footer ===== -->
-    <footer id="contato">
-        <h2>Contato</h2>
-        <div class="contatos">
-            <a href="https://www.linkedin.com/in/mateus-da-conceição-lima-66976a301?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-                LinkedIn
-            </a>
-            <a href="https://github.com/MateusCLima11" target="_blank">
-                GitHub
-            </a>
-            <a href="mailto:mateuslimasesi@gmail.com">
-                E-mail
-            </a>
-        </div>
-
-        <p style="margin-top: 40px; color: #d1d5db; font-size: 0.9rem;">
-            &copy; 2026 Mateus C. Lima. Todos os direitos reservados.
-        </p>
     </footer>
 
-    <script src="script.js"></script>
+    <!-- MODAL DA CERTIFICAÇÃO -->
+    <dialog class="certification-modal" id="certification-modal">
+        <div class="modal-content">
+            <button
+                class="modal-close"
+                id="close-certification"
+                type="button"
+                aria-label="Fechar janela"
+            >
+                ×
+            </button>
+
+            <span class="section-index">CERTIFICAÇÃO</span>
+            <div class="certification-mark modal-mark">AWS</div>
+
+            <h2>AWS Academy Cloud Architecting</h2>
+
+            <p>
+                Formação voltada aos fundamentos de arquitetura em nuvem,
+                abordando conceitos de infraestrutura, serviços e
+                construção de soluções utilizando a plataforma AWS.
+            </p>
+
+            <p class="modal-observation">
+                Consulte seus registros ou certificado original para
+                conferir a carga horária e os detalhes de conclusão.
+            </p>
+
+            <a
+                href="https://www.credly.com/badges/60935c5f-ab55-4b33-b9f0-d05b16f9b665/public_url"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link"
+            >
+                Ver certificado <span>↗</span>
+            </a>
+        </div>
+    </dialog>
 </body>
 </html>
