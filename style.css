@@ -1010,10 +1010,10 @@ a:focus-visible {
 ========================================= */
 
 .education-brand {
-    width: 106px;
-    height: 44px;
+    width: 114px;
+    height: 48px;
     margin-top: 10px;
-    padding: 6px 10px;
+    padding: 5px 8px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1041,20 +1041,21 @@ a:focus-visible {
     background: transparent;
     border-radius: 0;
     padding: 0;
-    transform: none;
 }
 
+/* maior ganho em ufrb e senai */
 .education-brand--ufrb img {
-    max-height: 32px;
-}
-
-.education-brand--senai img {
-    max-height: 20px;
+    transform: scale(1.24);
 }
 
 .education-brand--sesi img {
-    max-height: 22px;
+    transform: scale(1.14);
 }
+
+.education-brand--senai img {
+    transform: scale(1.04);
+}
+
 /* =========================================
 15. RESPONSIVIDADE
 ========================================= */
