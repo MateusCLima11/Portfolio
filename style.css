@@ -1,23 +1,33 @@
-
 /* =========================================
-   1. CONFIGURAÇÕES GERAIS
+1. CONFIGURAÇÕES GERAIS (TEMA BAUNILHA / CREME)
 ========================================= */
 
 :root {
-    --bg: #f7f7f4;
-    --surface: #ffffff;
-    --surface-soft: #efefeb;
+    --bg: #f6efe2;
+    --surface: #fbf6ec;
+    --surface-soft: #efe6d5;
+    --section-warm: #efe7d6;
+    --aside-warm: #e6dcc8;
+    --aside-education: #e3dcd0;
+    --contact-warm: #e8decb;
 
-    --text: #20231f;
-    --text-secondary: #62665f;
-    --text-muted: #858980;
+    --text: #1f241e;
+    --text-secondary: #566055;
+    --text-muted: #768075;
 
-    --accent: #315b4c;
-    --accent-dark: #244638;
-    --accent-soft: #e3ebe5;
+    --accent: #295646;
+    --accent-dark: #1c3e32;
+    --accent-soft: #dfd8c4;
+    --on-accent: #fbf6ec;
 
-    --border: #dedfd8;
-    --border-strong: #c9cbc2;
+    --header-bg: rgba(246, 239, 226, 0.92);
+    --border: #dfd6c3;
+    --border-strong: #c8bca4;
+    --selection-bg: #295646;
+    --selection-text: #fbf6ec;
+    --decoration-color: rgba(41, 86, 70, 0.08);
+    --backdrop-bg: rgba(22, 29, 25, 0.55);
+    --logo-plate: transparent;
 
     --font-body: "DM Sans", sans-serif;
     --font-heading: "Manrope", sans-serif;
@@ -29,10 +39,44 @@
 }
 
 /* =========================================
-   2. RESET
+1B. MODO ESCURO
 ========================================= */
 
-* {
+[data-theme="dark"] {
+    --bg: #111613;
+    --surface: #181f1b;
+    --surface-soft: #202923;
+    --section-warm: #151b17;
+    --aside-warm: #1d2620;
+    --aside-education: #1b241f;
+    --contact-warm: #151c18;
+
+    --text: #f2e9da;
+    --text-secondary: #b5bfb6;
+    --text-muted: #849086;
+
+    --accent: #65ad91;
+    --accent-dark: #7ec2a7;
+    --accent-soft: rgba(101, 173, 145, 0.18);
+    --on-accent: #0f1512;
+
+    --header-bg: rgba(17, 22, 19, 0.9);
+    --border: #28332c;
+    --border-strong: #37463d;
+    --selection-bg: #65ad91;
+    --selection-text: #0f1512;
+    --decoration-color: rgba(101, 173, 145, 0.06);
+    --backdrop-bg: rgba(7, 10, 8, 0.72);
+    --logo-plate: #f6efe2;
+}
+
+/* =========================================
+2. RESET
+========================================= */
+
+*,
+*::before,
+*::after {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -50,6 +94,7 @@ body {
     font-size: 16px;
     line-height: 1.7;
     -webkit-font-smoothing: antialiased;
+    transition: background-color var(--transition), color var(--transition);
 }
 
 body,
@@ -83,8 +128,8 @@ a:focus-visible {
 }
 
 ::selection {
-    background: var(--accent);
-    color: #ffffff;
+    background: var(--selection-bg);
+    color: var(--selection-text);
 }
 
 .container {
@@ -93,16 +138,17 @@ a:focus-visible {
 }
 
 /* =========================================
-   3. CABEÇALHO E NAVEGAÇÃO
+3. CABEÇALHO E NAVEGAÇÃO
 ========================================= */
 
 .site-header {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(247, 247, 244, 0.94);
-    border-bottom: 1px solid rgba(222, 223, 216, 0.8);
+    background: var(--header-bg);
+    border-bottom: 1px solid var(--border);
     backdrop-filter: blur(14px);
+    transition: background-color var(--transition), border-color var(--transition);
 }
 
 .navbar {
@@ -110,6 +156,7 @@ a:focus-visible {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    gap: 20px;
 }
 
 .logo {
@@ -128,7 +175,7 @@ a:focus-visible {
     display: grid;
     place-items: center;
     background: var(--accent);
-    color: #ffffff;
+    color: var(--on-accent);
     font-family: var(--font-heading);
     font-size: 15px;
     font-weight: 800;
@@ -137,7 +184,7 @@ a:focus-visible {
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 34px;
+    gap: 30px;
 }
 
 .nav-links a {
@@ -157,6 +204,27 @@ a:focus-visible {
 
 .nav-contact span {
     margin-left: 4px;
+}
+
+.theme-toggle {
+    min-height: 34px;
+    padding: 0 12px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--text);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    cursor: pointer;
+    transition:
+        background var(--transition),
+        border-color var(--transition),
+        color var(--transition);
+}
+
+.theme-toggle:hover {
+    border-color: var(--accent);
+    color: var(--accent);
 }
 
 .menu-toggle {
@@ -180,7 +248,7 @@ a:focus-visible {
 }
 
 /* =========================================
-   4. ELEMENTOS REUTILIZÁVEIS
+4. ELEMENTOS REUTILIZÁVEIS
 ========================================= */
 
 .eyebrow,
@@ -277,7 +345,7 @@ a:focus-visible {
 
 .button-primary {
     background: var(--accent);
-    color: #ffffff;
+    color: var(--on-accent);
 }
 
 .button-primary:hover {
@@ -299,7 +367,7 @@ a:focus-visible {
 }
 
 /* =========================================
-   5. HERO
+5. HERO
 ========================================= */
 
 .hero {
@@ -407,7 +475,7 @@ a:focus-visible {
 }
 
 /* =========================================
-   6. SOBRE
+6. SOBRE
 ========================================= */
 
 .section-about {
@@ -456,7 +524,7 @@ a:focus-visible {
 }
 
 /* =========================================
-   7. FORMAÇÃO
+7. FORMAÇÃO
 ========================================= */
 
 .education-list {
@@ -512,11 +580,11 @@ a:focus-visible {
 }
 
 /* =========================================
-   8. PROJETOS
+8. PROJETOS
 ========================================= */
 
 .section-projects {
-    background: #f0f1ec;
+    background: var(--section-warm);
 }
 
 .projects-list {
@@ -588,9 +656,16 @@ a:focus-visible {
 .skill-tags span {
     padding: 6px 10px;
     border: 1px solid var(--border-strong);
+    background: var(--surface);
     color: var(--text-secondary);
     font-size: 10px;
     line-height: 1.4;
+}
+
+.project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
 }
 
 .project-link {
@@ -624,11 +699,11 @@ a:focus-visible {
     flex-direction: column;
     justify-content: space-between;
     padding: 16px;
-    background: #e6e9e2;
+    background: var(--aside-warm);
 }
 
 .project-aside-education {
-    background: #e4e9e5;
+    background: var(--aside-education);
 }
 
 .project-aside-label {
@@ -651,7 +726,7 @@ a:focus-visible {
 }
 
 /* =========================================
-   9. CERTIFICAÇÕES
+9. CERTIFICAÇÕES
 ========================================= */
 
 .certification-card {
@@ -670,7 +745,7 @@ a:focus-visible {
     display: grid;
     place-items: center;
     background: #202f45;
-    color: #ffffff;
+    color: #f6efe2;
     font-family: var(--font-heading);
     font-size: 23px;
     font-weight: 800;
@@ -709,7 +784,7 @@ a:focus-visible {
 }
 
 /* =========================================
-   10. COMPETÊNCIAS
+10. COMPETÊNCIAS
 ========================================= */
 
 .section-skills {
@@ -728,6 +803,7 @@ a:focus-visible {
 .skill-group {
     min-height: 245px;
     padding: 30px;
+    background: var(--surface-soft);
     border-right: 1px solid var(--border);
     border-bottom: 1px solid var(--border);
 }
@@ -762,13 +838,13 @@ a:focus-visible {
 }
 
 /* =========================================
-   11. CONTATO
+11. CONTATO
 ========================================= */
 
 .section-contact {
     position: relative;
     overflow: hidden;
-    background: #e9ede7;
+    background: var(--contact-warm);
 }
 
 .contact-content {
@@ -824,7 +900,7 @@ a:focus-visible {
     position: absolute;
     right: 0;
     bottom: -100px;
-    color: rgba(49, 91, 76, 0.07);
+    color: var(--decoration-color);
     font-family: var(--font-heading);
     font-size: 390px;
     font-weight: 800;
@@ -833,7 +909,7 @@ a:focus-visible {
 }
 
 /* =========================================
-   12. RODAPÉ
+12. RODAPÉ
 ========================================= */
 
 .site-footer {
@@ -860,7 +936,7 @@ a:focus-visible {
 }
 
 /* =========================================
-   13. MODAL
+13. MODAL
 ========================================= */
 
 .certification-modal {
@@ -868,12 +944,13 @@ a:focus-visible {
     margin: auto;
     padding: 0;
     border: 1px solid var(--border);
-    background: var(--bg);
+    border-radius: var(--radius);
+    background: var(--surface);
     color: var(--text);
 }
 
 .certification-modal::backdrop {
-    background: rgba(22, 29, 25, 0.55);
+    background: var(--backdrop-bg);
     backdrop-filter: blur(4px);
 }
 
@@ -889,6 +966,7 @@ a:focus-visible {
     width: 35px;
     height: 35px;
     border: 1px solid var(--border);
+    border-radius: var(--radius);
     background: transparent;
     color: var(--text-secondary);
     font-size: 25px;
@@ -928,7 +1006,46 @@ a:focus-visible {
 }
 
 /* =========================================
-   14. RESPONSIVIDADE
+14. BRAND - LOGOS DAS INSTITUIÇÕES DE ENSINO
+========================================= */
+
+.education-brand {
+    width: 110px;
+    height: 50px;
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.education-brand img {
+    display: block;
+    height: auto;
+    object-fit: contain;
+    background: var(--logo-plate);
+    border-radius: var(--radius);
+}
+
+[data-theme="dark"] .education-brand img {
+    padding: 6px 8px;
+}
+
+/* Controle individual pela LARGURA visual */
+.education-brand--ufrb img {
+    width: 78px;
+}
+
+.education-brand--senai img {
+    width: 90px;
+}
+
+.education-brand--sesi img {
+    width: 128px;
+    transform: translateX(-14px);
+}
+
+/* =========================================
+15. RESPONSIVIDADE
 ========================================= */
 
 @media (max-width: 900px) {
@@ -995,6 +1112,11 @@ a:focus-visible {
         display: block;
         padding: 13px 0;
         border-bottom: 1px solid var(--border);
+    }
+
+    .theme-toggle {
+        margin-top: 12px;
+        width: 100%;
     }
 
     .section {
@@ -1138,7 +1260,7 @@ a:focus-visible {
 }
 
 /* =========================================
-   15. MOVIMENTO REDUZIDO
+16. MOVIMENTO REDUZIDO
 ========================================= */
 
 @media (prefers-reduced-motion: reduce) {
@@ -1152,32 +1274,31 @@ a:focus-visible {
     }
 }
 
-/* BRAND - Logos das Instituições de Ensino */
-.education-brand {
-    width: 110px;
-    height: 50px;
-    margin-top: 12px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+/* Scrollbar integrada ao tema (Firefox + Chrome/Edge/Safari) */
+html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) var(--bg);
 }
 
-.education-brand img {
-    display: block;
-    height: auto;
-    object-fit: contain;
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
 }
 
-/* Controle individual pela LARGURA visual */
-.education-brand--ufrb img {
-    width: 78px;
+::-webkit-scrollbar-track {
+    background: var(--bg);
 }
 
-.education-brand--senai img {
-    width: 90px;
+::-webkit-scrollbar-thumb {
+    background: var(--surface-soft);
+    border: 2px solid var(--bg);
+    border-radius: 999px;
 }
 
-.education-brand--sesi img {
-    width: 128px;
-    transform: translateX(-14px);
+::-webkit-scrollbar-thumb:hover {
+    background: var(--border-strong);
+}
+
+::-webkit-scrollbar-corner {
+    background: var(--bg);
 }
